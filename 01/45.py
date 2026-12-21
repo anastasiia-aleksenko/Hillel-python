@@ -1,7 +1,7 @@
 def generate_cube_numbers(end):
     for number in range(2, end):
             cube = number ** 3
-            if cube >= end:
+            if cube > end:
                 return
             yield cube
 
