@@ -9,4 +9,4 @@ if sentence:
         new_sentence = new_sentence + word + ' '
     print(new_sentence.strip())
 else:
-    print('Введите строку:')
+    print('Введите строку')
